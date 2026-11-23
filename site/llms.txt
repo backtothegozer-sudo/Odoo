@@ -24,6 +24,8 @@
 - https://odoo.underside.be/google7af869e5e0e8f999.html
 
 ## Blog Articles (FR)
+- https://odoo.underside.be/odoo-20-dependances-taches-projet-belgique-france.html
+- https://odoo.underside.be/odoo-20-contrats-cadres-achats-belgique-france.html
 - https://odoo.underside.be/odoo-20-notes-frais-controle-remboursement-belgique-france.html
 - https://odoo.underside.be/odoo-20-documents-gouvernance-belgique-france.html
 - https://odoo.underside.be/odoo-20-numerisation-factures-fournisseurs-belgique-france.html
@@ -156,6 +158,8 @@
 - https://odoo.underside.be/odoo-integrateur-belgique-france.html
 
 ## Blog Articles (EN)
+- https://odoo.underside.be/en/odoo-20-project-task-dependencies-belgium-france.html
+- https://odoo.underside.be/en/odoo-20-purchase-agreements-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-expenses-control-reimbursement-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-documents-governance-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-vendor-bill-digitization-belgium-france.html
