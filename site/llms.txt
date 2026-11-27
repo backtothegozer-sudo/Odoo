@@ -24,6 +24,7 @@
 - https://odoo.underside.be/google7af869e5e0e8f999.html
 
 ## Blog Articles (FR)
+- https://odoo.underside.be/odoo-20-reapprovisionnement-temporaire-belgique-france.html
 - https://odoo.underside.be/odoo-20-ajustements-inventaire-belgique-france.html
 - https://odoo.underside.be/odoo-20-plans-acquisition-conges-belgique-france.html
 - https://odoo.underside.be/odoo-20-dependances-taches-projet-belgique-france.html
@@ -160,6 +161,7 @@
 - https://odoo.underside.be/odoo-integrateur-belgique-france.html
 
 ## Blog Articles (EN)
+- https://odoo.underside.be/en/odoo-20-temporary-reordering-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-inventory-adjustments-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-time-off-accrual-plans-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-project-task-dependencies-belgium-france.html
