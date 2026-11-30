@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://odoo.underside.be/odoo-20-regles-approbation-studio-belgique-france.html</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/odoo-20-regles-approbation-studio-belgique-france.html" /><xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/odoo-20-studio-approval-rules-belgium-france.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/odoo-20-regles-approbation-studio-belgique-france.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://odoo.underside.be/en/odoo-20-studio-approval-rules-belgium-france.html</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/odoo-20-regles-approbation-studio-belgique-france.html" /><xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/odoo-20-studio-approval-rules-belgium-france.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/odoo-20-regles-approbation-studio-belgique-france.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://odoo.underside.be/odoo-20-cloture-exercice-belgique-france.html</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/odoo-20-cloture-exercice-belgique-france.html" /><xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/odoo-20-financial-year-closing-belgium-france.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/odoo-20-cloture-exercice-belgique-france.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://odoo.underside.be/en/odoo-20-financial-year-closing-belgium-france.html</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/odoo-20-cloture-exercice-belgique-france.html" /><xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/odoo-20-financial-year-closing-belgium-france.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/odoo-20-cloture-exercice-belgique-france.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://odoo.underside.be/odoo-20-demandes-prix-alternatives-belgique-france.html</loc><lastmod>2026-11-28</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/odoo-20-demandes-prix-alternatives-belgique-france.html" /><xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/odoo-20-alternative-rfqs-belgium-france.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/odoo-20-demandes-prix-alternatives-belgique-france.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://odoo.underside.be/en/odoo-20-alternative-rfqs-belgium-france.html</loc><lastmod>2026-11-28</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/odoo-20-demandes-prix-alternatives-belgique-france.html" /><xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/odoo-20-alternative-rfqs-belgium-france.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/odoo-20-demandes-prix-alternatives-belgique-france.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://odoo.underside.be/odoo-20-reapprovisionnement-temporaire-belgique-france.html</loc><lastmod>2026-11-27</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/odoo-20-reapprovisionnement-temporaire-belgique-france.html" /><xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/odoo-20-temporary-reordering-belgium-france.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/odoo-20-reapprovisionnement-temporaire-belgique-france.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -167,7 +171,7 @@
   </url>
   <url>
     <loc>https://odoo.underside.be/blog</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/blog" />
@@ -959,7 +963,7 @@
   </url>
   <url>
     <loc>https://odoo.underside.be/en/blog</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://odoo.underside.be/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://odoo.underside.be/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://odoo.underside.be/blog" />
