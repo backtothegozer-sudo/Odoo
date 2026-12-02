@@ -24,6 +24,7 @@
 - https://odoo.underside.be/google7af869e5e0e8f999.html
 
 ## Blog Articles (FR)
+- https://odoo.underside.be/odoo-20-gouvernance-applications-belgique-france.html
 - https://odoo.underside.be/odoo-20-regles-approbation-studio-belgique-france.html
 - https://odoo.underside.be/odoo-20-cloture-exercice-belgique-france.html
 - https://odoo.underside.be/odoo-20-demandes-prix-alternatives-belgique-france.html
@@ -164,6 +165,7 @@
 - https://odoo.underside.be/odoo-integrateur-belgique-france.html
 
 ## Blog Articles (EN)
+- https://odoo.underside.be/en/odoo-20-app-governance-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-studio-approval-rules-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-financial-year-closing-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-alternative-rfqs-belgium-france.html
