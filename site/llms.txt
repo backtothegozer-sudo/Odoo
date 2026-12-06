@@ -24,6 +24,7 @@
 - https://odoo.underside.be/google7af869e5e0e8f999.html
 
 ## Blog Articles (FR)
+- https://odoo.underside.be/odoo-20-signature-automatisation-belgique-france.html
 - https://odoo.underside.be/odoo-20-planning-roles-belgique-france.html
 - https://odoo.underside.be/odoo-20-sla-helpdesk-belgique-france.html
 - https://odoo.underside.be/odoo-20-double-authentification-belgique-france.html
@@ -168,6 +169,7 @@
 - https://odoo.underside.be/odoo-integrateur-belgique-france.html
 
 ## Blog Articles (EN)
+- https://odoo.underside.be/en/odoo-20-sign-automation-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-planning-roles-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-helpdesk-sla-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-two-factor-authentication-belgium-france.html
