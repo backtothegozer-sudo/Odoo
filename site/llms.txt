@@ -24,6 +24,7 @@
 - https://odoo.underside.be/google7af869e5e0e8f999.html
 
 ## Blog Articles (FR)
+- https://odoo.underside.be/odoo-20-helpdesk-knowledge-belgique-france.html
 - https://odoo.underside.be/odoo-20-rendez-vous-capacite-belgique-france.html
 - https://odoo.underside.be/odoo-20-signature-automatisation-belgique-france.html
 - https://odoo.underside.be/odoo-20-planning-roles-belgique-france.html
@@ -170,6 +171,7 @@
 - https://odoo.underside.be/odoo-integrateur-belgique-france.html
 
 ## Blog Articles (EN)
+- https://odoo.underside.be/en/odoo-20-helpdesk-knowledge-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-appointments-capacity-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-sign-automation-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-planning-roles-belgium-france.html
