@@ -127,6 +127,18 @@
 
   function equivalentPathForLang(pathname, targetLang) {
     var path = pathname || "/";
+    // This article pair uses translated slugs. Keep the .html form (and local
+    // file preview prefix) if the reader is already using it.
+    var previewRoot = window.location.protocol === "file:" ? path.lastIndexOf("/site/") : -1;
+    var base = previewRoot === -1 ? "" : path.slice(0, previewRoot + "/site".length);
+    var extension = /\.html$/.test(path) ? ".html" : "";
+    var route = path.slice(base.length, path.length - extension.length);
+    var reportingFr = "/odoo-e-reporting-belgique-2026";
+    var reportingEn = "/en/odoo-belgium-e-reporting-2026";
+    if (route === reportingFr || route === reportingEn) {
+      return base + (targetLang === "en" ? reportingEn : reportingFr) + extension;
+    }
+
     if (window.location.protocol === "file:") {
       if (targetLang === "en") {
         if (path.indexOf("/site/en/") !== -1) return path;
