@@ -1769,9 +1769,62 @@
     refresh();
   }
 
-  function initMobileMenus() {
-    var navs = document.querySelectorAll(".nav");
-    if (!navs.length) return;
+  // Enhance the existing header without changing article-only "back" links.
+  function initSiteNavigation() {
+    var header = document.querySelector("header");
+    var brand = header && header.querySelector(".brand");
+    if (!brand) return;
+
+    var en = document.documentElement.lang === "en";
+    var home = header.querySelector('a[href="#services"]') ? "" : "index.html";
+    var nav = document.createElement("nav");
+    nav.className = "site-bar";
+    nav.setAttribute("aria-label", en ? "Main navigation" : "Navigation principale");
+    nav.innerHTML =
+      '<button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu">' +
+        '<span></span><span></span><span></span>' +
+      '</button>' +
+      '<div class="site-menu" id="site-menu">' +
+        '<div class="nav-main"></div><div class="nav-actions"></div>' +
+      '</div>';
+    var main = nav.querySelector(".nav-main");
+    var actions = nav.querySelector(".nav-actions");
+
+    function link(group, href, fr, english) {
+      var a = document.createElement("a");
+      a.href = href;
+      a.textContent = en ? english : fr;
+      if (!a.hash && a.pathname.replace(/\.html$/, "") === location.pathname.replace(/\.html$/, "")) {
+        a.setAttribute("aria-current", "page");
+      }
+      group.appendChild(a);
+    }
+
+    if (header.querySelector('a[href="#workflow"]')) {
+      // The field teams landing page has its own in-page journey.
+      link(main, "#workflow", "Flux", "Workflow");
+      link(main, "#modules", "Modules", "Modules");
+      link(main, en ? "#method" : "#methode", "Méthode", "Method");
+      link(actions, "index.html#contact", "Contact", "Contact");
+      link(actions, en ? "#assessment" : "#diagnostic", "Diagnostic", "Assessment");
+    } else {
+      link(main, home + "#services", "Services", "Services");
+      link(main, home + "#modules", "Modules", "Modules");
+      link(main, home + "#method", "Méthode", "Method");
+      link(main, home + "#clients", "Références", "References");
+      link(main, "blog.html", "Blog", "Blog");
+      link(main, home + "#faq", "FAQ", "FAQ");
+      link(actions, home + "#contact", "Contact", "Contact");
+      link(actions, home + "#contact", "Demander une démo", "Request a demo");
+    }
+
+    nav.prepend(brand);
+    header.classList.add("site-header");
+    header.replaceChildren(nav);
+    // Keep the fixed header above overlays even on isolated landing pages.
+    if (header.parentElement !== document.body) document.body.prepend(header);
+    var button = nav.querySelector(".menu-toggle");
+    var menu = nav.querySelector(".site-menu");
     var backdrop = document.querySelector(".mobile-menu-backdrop");
     if (!backdrop) {
       backdrop = document.createElement("div");
@@ -1779,70 +1832,38 @@
       document.body.appendChild(backdrop);
     }
 
-    function refreshBodyMenuState() {
-      var hasOpen = !!document.querySelector(".nav.is-open");
-      document.body.classList.toggle("mobile-menu-open", hasOpen);
-      backdrop.classList.toggle("is-active", hasOpen);
+    function setOpen(open) {
+      nav.classList.toggle("is-open", open);
+      button.setAttribute("aria-expanded", String(open));
+      document.body.classList.toggle("mobile-menu-open", open);
+      backdrop.classList.toggle("is-active", open);
     }
 
-    navs.forEach(function (nav) {
-      var button = nav.querySelector(".burger-btn");
-      var menu = nav.querySelector(".nav-links, .links");
-      if (!button || !menu) return;
-
-      function setMenuState(open) {
-        nav.classList.toggle("is-open", !!open);
-        button.setAttribute("aria-expanded", open ? "true" : "false");
-        refreshBodyMenuState();
-      }
-
-      function closeMenu() {
-        setMenuState(false);
-      }
-
-      button.addEventListener("click", function () {
-        var willOpen = !nav.classList.contains("is-open");
-        setMenuState(willOpen);
-      });
-
-      menu.addEventListener("click", function (ev) {
-        var link = ev.target.closest("a[href]");
-        if (!link) return;
-        closeMenu();
-      });
-
-      document.addEventListener("click", function (ev) {
-        if (!nav.classList.contains("is-open")) return;
-        if (ev.target.closest(".burger-btn")) return;
-        if (ev.target.closest(".nav-links, .links")) return;
-        closeMenu();
-      });
-
-      document.addEventListener("keydown", function (ev) {
-        if (ev.key !== "Escape") return;
-        closeMenu();
-      });
-
-      window.addEventListener("resize", function () {
-        if (window.innerWidth > 900) closeMenu();
-      });
+    button.addEventListener("click", function () {
+      setOpen(!nav.classList.contains("is-open"));
     });
-
-    backdrop.addEventListener("click", function () {
-      var openNavs = document.querySelectorAll(".nav.is-open");
-      openNavs.forEach(function (openNav) {
-        openNav.classList.remove("is-open");
-        var btn = openNav.querySelector(".burger-btn");
-        if (btn) btn.setAttribute("aria-expanded", "false");
-      });
-      refreshBodyMenuState();
+    document.addEventListener("click", function (event) {
+      if (!nav.classList.contains("is-open") || button.contains(event.target)) return;
+      if (!menu.contains(event.target) || event.target.closest("a")) setOpen(false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        setOpen(false);
+        button.focus();
+      }
+    });
+    nav.addEventListener("focusout", function (event) {
+      if (event.relatedTarget && !nav.contains(event.relatedTarget)) setOpen(false);
+    });
+    window.matchMedia("(max-width: 900px)").addEventListener("change", function () {
+      setOpen(false);
     });
   }
 
+  initSiteNavigation();
   initFixedHeaderOffset();
   if (initLanguageRouting()) return;
   initLanguageSwitch();
   initDesktopSpaceInvaders();
   ensureScrollTopBubble();
-  initMobileMenus();
 })();
