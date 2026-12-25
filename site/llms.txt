@@ -24,6 +24,7 @@
 - https://odoo.underside.be/google7af869e5e0e8f999.html
 
 ## Blog Articles (FR)
+- https://odoo.underside.be/odoo-renouvellement-abonnements-belgique-france.html
 - https://odoo.underside.be/odoo-20-abonnements-facturation-belgique-france.html
 - https://odoo.underside.be/odoo-20-affectation-automatique-helpdesk-belgique-france.html
 - https://odoo.underside.be/odoo-20-cloture-tickets-helpdesk-belgique-france.html
@@ -179,6 +180,7 @@
 - https://odoo.underside.be/odoo-integrateur-belgique-france.html
 
 ## Blog Articles (EN)
+- https://odoo.underside.be/en/odoo-subscription-renewals-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-subscriptions-billing-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-helpdesk-automatic-assignment-belgium-france.html
 - https://odoo.underside.be/en/odoo-20-helpdesk-ticket-closure-belgium-france.html
